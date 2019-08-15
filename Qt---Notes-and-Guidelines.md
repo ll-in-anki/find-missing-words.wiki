@@ -8,7 +8,32 @@ From there we have a layout (`QVBoxLayout` in `ui.py`) which holds widgets and s
 ## Guidelines
 
 Each visual component should probably have its own class that implements some widget or layout.
-Within each of those classes should house the view and controller portions.
+Within each of those classes there should be the presentation logic, at least.
 
-- The view portion can be handled within `self.render()` which is called by the `__init__()` class constructor.
-- The controller portion can be handled with other class methods, but we might want to separate things into another class if things get crowded.
+- The presentation logic can be handled within `self.render()` (arbitrary name I used) which is called by the `__init__()` class constructor.
+  - `self.render()` would create child widgets/layouts which would be added to the class (e.g. `self.addLayout(...)` or `self.addWidget(...)`)
+- The business logic can be handled here, but we might want to separate things into another class if things get crowded. This is probably a good idea to do early anyway since we know the add-on will grow.
+
+### Example
+ 
+```py
+# views/custom_widget.py
+
+from aqt.qt import *
+
+class CustomWidget(QWidget):
+  def __init__(self):
+    super().__init__()
+    self.render()
+
+  def render(self):
+     self.layout = QVBoxLayout()
+     self.button = QPushButton()
+     self.button.clicked.connect(self.doSomething)
+     self.layout.addWidget(self.button)
+     self.addLayout(self.layout)
+
+  def doSomething(self):
+      # Biz logic
+      pass
+```
