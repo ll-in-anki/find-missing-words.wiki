@@ -2,7 +2,7 @@
 
 Basically, widgets hold layouts which hold widgets which hold layouts and so on...
 
-It all starts with QWidget (seen in `ui.py`).
+It all starts with `QWidget` (seen in `ui.py`).
 From there we have a layout (`QVBoxLayout` in `ui.py`) which holds widgets and so on.
 
 ## Guidelines
