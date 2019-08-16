@@ -49,3 +49,7 @@ A few links which might help with faster addon development:
 
 - [This discussion post](https://anki.tenderapp.com/discussions/add-ons/12396-add-on-development-environment-help-needed). 
   - Namely [this addon reloader](https://ankiweb.net/shared/info/348783334) and [this guide](https://chrisk91.me/2018/02/13/Setting-up-VSCode-for-Anki-addon-development.html) (vscode and pycharm discussed).
+
+## Further Reading
+
+- [Anki Addon Documentation](https://apps.ankiweb.net/docs/addons.html)
