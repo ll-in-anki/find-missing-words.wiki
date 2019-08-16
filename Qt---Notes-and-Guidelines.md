@@ -5,6 +5,11 @@ Basically, widgets hold layouts which hold widgets which hold layouts and so on.
 It all starts with `QWidget` (seen in `ui.py`).
 From there we have a layout (`QVBoxLayout` in `ui.py`) which holds widgets and so on.
 
+Documentation:
+- [All layouts and widgets](https://www.riverbankcomputing.com/static/Docs/PyQt5/api/qtwidgets/qtwidgets-module.html)
+- [More on layouts](https://www.tutorialspoint.com/pyqt/pyqt_layout_management.htm)
+- [More on widgets](https://www.tutorialspoint.com/pyqt/pyqt_basic_widgets.htm)
+
 ## Guidelines
 
 Each visual component should probably have its own class that implements some widget or layout.
@@ -37,9 +42,3 @@ class CustomWidget(QWidget):
       # Biz logic
       pass
 ```
-
-### Further Reading
-
-- PyQT
-  - [Layouts](https://www.tutorialspoint.com/pyqt/pyqt_layout_management.htm)
-  - [Widgets](https://www.tutorialspoint.com/pyqt/pyqt_basic_widgets.htm)
