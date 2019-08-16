@@ -37,3 +37,9 @@ class CustomWidget(QWidget):
       # Biz logic
       pass
 ```
+
+### Further Reading
+
+- PyQT
+  - [Layouts](https://www.tutorialspoint.com/pyqt/pyqt_layout_management.htm)
+  - [Widgets](https://www.tutorialspoint.com/pyqt/pyqt_basic_widgets.htm)
