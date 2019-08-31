@@ -7,6 +7,7 @@ From there we have a layout (`QVBoxLayout` in `ui.py`) which holds widgets and s
 
 Documentation:
 - [All layouts and widgets](https://www.riverbankcomputing.com/static/Docs/PyQt5/api/qtwidgets/qtwidgets-module.html)
+- [QPyt5 reference guide](https://www.riverbankcomputing.com/static/Docs/PyQt5/)
 - [More on layouts](https://www.tutorialspoint.com/pyqt/pyqt_layout_management.htm)
 - [More on widgets](https://www.tutorialspoint.com/pyqt/pyqt_basic_widgets.htm)
 
@@ -53,3 +54,11 @@ A few links which might help with faster addon development:
 ## Further Reading
 
 - [Anki Addon Documentation](https://apps.ankiweb.net/docs/addons.html)
+
+
+## Tools
+
+ - Glutanimate's Anki Add-on Builder: 
+[Github](https://github.com/glutanimate/anki-addon-builder), 
+[Documentation](https://pypi.org/project/aab/)
+
