@@ -13,6 +13,8 @@ Documentation:
 
 ## Guidelines
 
+> **Note:** may change soon with introduction of .ui files
+
 Each visual component should probably have its own class that implements some widget or layout.
 Within each of those classes there should be the presentation logic, at least.
 
