@@ -48,7 +48,7 @@ class CustomWidget(QWidget):
 
 - The addon reloader allows you to refresh the addon with couple of clicks vs. restarting Anki
 - Attach to the Anki process in your IDE/editor to help reduce debugging time significantly
-  - Tutorials: PyCharm (Linux-only), VS Code
+  - Tutorials: [PyCharm (Linux-only)](https://github.com/ll-in-anki/anki-LL/wiki/Debugging:-Attach-PyCharm-to-Anki-Process), VS Code
 
 A few links which might help with faster addon development:
 
