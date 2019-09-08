@@ -46,19 +46,20 @@ class CustomWidget(QWidget):
 
 ## Environment
 
-- The addon reloader allows you to refresh the addon with couple of clicks vs. restarting Anki
+- PyCharm users: clone [anki source](https://github.com/dae/anki) somewhere and open it in alongside addon project.
+  - Go to Settings -> Project: <addon> -> Project Dependencies -> Check "anki" for your addon project's dependencies, leave anki dependencies blank.
+- The [addon reloader](https://github.com/ll-in-anki/AnkiAddonReloader) allows you to refresh the addon with couple of clicks vs. restarting Anki
 - Attach to the Anki process in your IDE/editor to help reduce debugging time significantly
   - Tutorials: [PyCharm (Linux-only)](https://github.com/ll-in-anki/anki-LL/wiki/Debugging:-Attach-PyCharm-to-Anki-Process), VS Code
 
-A few links which might help with faster addon development:
+Other links:
 
 - [This discussion post](https://anki.tenderapp.com/discussions/add-ons/12396-add-on-development-environment-help-needed). 
-  - Namely [this addon reloader](https://ankiweb.net/shared/info/348783334) and [this guide](https://chrisk91.me/2018/02/13/Setting-up-VSCode-for-Anki-addon-development.html) (vscode and pycharm discussed).
+- [This VS code guide](https://chrisk91.me/2018/02/13/Setting-up-VSCode-for-Anki-addon-development.html)
 
 ## Further Reading
 
 - [Anki Addon Documentation](https://apps.ankiweb.net/docs/addons.html)
-
 
 ## Tools
 
